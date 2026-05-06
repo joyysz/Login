@@ -11,8 +11,8 @@
     <ItemGroup>
         <None Remove="Images\images.jpg"/>
         <Resource Include="Images\images.jpg"/>
-        <None Remove="Images\images (1).jpg" />
-        <Resource Include="Images\padrao.jpg" />
+        <None Remove="Images\images (1).jpg"/>
+        <Resource Include="Images\padrao.jpg"/>
     </ItemGroup>
 
 </Project>
